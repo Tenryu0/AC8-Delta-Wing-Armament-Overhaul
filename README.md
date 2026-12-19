@@ -38,3 +38,5 @@ Mods overriding the same aircraft player/display Blueprints, weapon tables or ra
 ## Release status
 
 The owner's locally accepted ZIP is retained byte-for-byte. This repository does not redistribute the ZIP pending clearance of included game-origin mesh data. Do not download GitHub's source archive expecting a playable package. See [the checksum](SHA256SUMS.txt), [release manifest](release-manifest.json) and [verification tool](tools/release_archive.py).
+
+For authorized holders of an existing RC6 triplet, run `python -B tools/recover_archive.py "path/to/RC6-folder" recovered.zip` from the repository root on Windows (tested with Python 3.13). The folder must contain the three files listed above. This restores a lost archive and cannot generate a first installation from Steam files. See the [distribution review](THIRD_PARTY.md).

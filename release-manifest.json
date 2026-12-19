@@ -7,7 +7,12 @@
     "name": "AC8_Delta_Wing_Armament_Overhaul_Gripen_Typhoon_Rafale_RC6_Build27079173_offline-test.zip",
     "sha256": "4c3e4a317de783284b6c6825184b2dc02a5e2d96df138e95291f35a19f6bfd89",
     "size": 4506050,
-    "leaf": "AC8_Delta_Wing_Armament_Overhaul_Gripen_Typhoon_Rafale_RC6"
+    "leaf": "AC8_Delta_Wing_Armament_Overhaul_Gripen_Typhoon_Rafale_RC6",
+    "members": {
+      "pak": "75e7144577253917f6da7312ef5e585b12fb728226a22b0938323751a6b555cd",
+      "ucas": "501fa1ebf35a7c6ba41091c24ee9bc492ca1dc6ec6230c73019e582f09f2d512",
+      "utoc": "f9b871f478d0eb48bf431735c8262489a1d56692dbc33b87d8622d4873593bb7"
+    }
   },
   "loadouts": {
     "gripen_e": [
