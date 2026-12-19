@@ -1,0 +1,74 @@
+{
+  "version": "1.0.0",
+  "baseline": "RC6",
+  "steam_build": 27079173,
+  "manual_acceptance": "reported by owner",
+  "archive": {
+    "name": "AC8_Delta_Wing_Armament_Overhaul_Gripen_Typhoon_Rafale_RC6_Build27079173_offline-test.zip",
+    "sha256": "4c3e4a317de783284b6c6825184b2dc02a5e2d96df138e95291f35a19f6bfd89",
+    "size": 4506050,
+    "leaf": "AC8_Delta_Wing_Armament_Overhaul_Gripen_Typhoon_Rafale_RC6"
+  },
+  "loadouts": {
+    "gripen_e": [
+      [
+        "SASM",
+        20,
+        10,
+        "MiG-21bis r0 (visual only)"
+      ],
+      [
+        "SOD",
+        26,
+        12,
+        "F/A-18E SOD and centered rack"
+      ],
+      [
+        "LAAM",
+        26,
+        14,
+        "Stock e0"
+      ]
+    ],
+    "typhoon": [
+      [
+        "LAAM",
+        30,
+        16,
+        "Stock e0"
+      ],
+      [
+        "SASM",
+        20,
+        8,
+        "MiG-21bis r0"
+      ],
+      [
+        "RKT",
+        26,
+        13,
+        "A-10C RKT and six seven-tube pods"
+      ]
+    ],
+    "rafale_m": [
+      [
+        "LAAM",
+        30,
+        16,
+        "Stock e0"
+      ],
+      [
+        "LACM",
+        18,
+        10,
+        "Stock f0"
+      ],
+      [
+        "2AAM",
+        30,
+        12,
+        "F-16C behavior; original Rafale HCAA f0 visuals"
+      ]
+    ]
+  }
+}
