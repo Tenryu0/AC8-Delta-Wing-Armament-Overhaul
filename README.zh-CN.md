@@ -36,6 +36,6 @@
 
 ## 归档状态
 
-本地原包未重新压缩或修改；包含的原版模型数据尚未核实公开分发许可，因此本仓库暂不提供可安装 ZIP。GitHub 自动生成的源码压缩包不能安装。见[校验值](SHA256SUMS.txt)、[变更记录](CHANGELOG.md)及[来源说明](THIRD_PARTY.md)。
+[下载 v1.0.0 安装包](https://github.com/Tenryu0/AC8-Delta-Wing-Armament-Overhaul/releases/download/v1.0.0/AC8_Delta_Wing_Armament_Overhaul_Gripen_Typhoon_Rafale_RC6_Build27079173_offline-test.zip)。正式版原样沿用已验收的 RC6，文件名中的 offline-test 和 RC6 目录名均保留，便于核对校验值。GitHub 自动生成的源码压缩包不能安装。见[校验值](SHA256SUMS.txt)、[变更记录](CHANGELOG.md)及[来源说明](THIRD_PARTY.md)。
 
 已有获准使用的 RC6 三件套时，可在仓库根目录执行 `python -B tools/recover_archive.py "三件套所在目录" recovered.zip` 恢复原包。已在 Windows Python 3.13 验证。工具只接受上述三个文件，无法用 Steam 原版文件生成首次安装包。详见[分发核查](THIRD_PARTY.md)。

@@ -14,4 +14,10 @@ Excluded from the public tree: all candidates and stock game material, local bui
 
 Verified the archived RC6 ZIP and all 30 chunks. A temporary rebuild with the original RC5 input and seven staged exports reproduced the accepted ZIP byte for byte. Five additions and two replacements preserve the other 22 asset chunks. This route depends on processed development inputs unavailable in a clean Steam installation. A stock-only generator would need authorized asset access and permission for the transformations described in [the distribution review](THIRD_PARTY.md).
 
-The recovery tool regenerated the same ZIP from the three accepted files and refused an existing destination. No gameplay test was repeated. The public repository contains verification and recovery code. The v1.0.0 installation release remains a draft without attachments until distribution rights are established.
+The recovery tool regenerated the same ZIP from the three accepted files and refused an existing destination. No gameplay test was repeated. The public repository contains verification and recovery code.
+
+## v1.0.0 publication
+
+The owner confirmed distribution authorization. [Release v1.0.0](https://github.com/Tenryu0/AC8-Delta-Wing-Armament-Overhaul/releases/tag/v1.0.0) uses the unchanged 4,506,050-byte RC6 ZIP and SHA256SUMS.txt. No gameplay or installation changes.
+
+SHA-256 `4c3e4a317de783284b6c6825184b2dc02a5e2d96df138e95291f35a19f6bfd89`
