@@ -40,3 +40,7 @@ Mods overriding the same aircraft player/display Blueprints, weapon tables or ra
 The owner's locally accepted ZIP is retained byte-for-byte. [Download the v1.0.0 installation ZIP](https://github.com/Tenryu0/AC8-Delta-Wing-Armament-Overhaul/releases/download/v1.0.0/AC8_Delta_Wing_Armament_Overhaul_Gripen_Typhoon_Rafale_RC6_Build27079173_offline-test.zip). The RC6 folder name and offline-test filename are preserved for checksum compatibility. Do not download GitHub's source archive expecting a playable package. See [the checksum](SHA256SUMS.txt), [release manifest](release-manifest.json) and [verification tool](tools/release_archive.py).
 
 For authorized holders of an existing RC6 triplet, run `python -B tools/recover_archive.py "path/to/RC6-folder" recovered.zip` from the repository root on Windows (tested with Python 3.13). The folder must contain the three files listed above. This restores a lost archive and cannot generate a first installation from Steam files. See the [distribution review](THIRD_PARTY.md).
+
+## License scope
+
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE-MITNC) applies to new original contributions solely owned by Tenryu0 introduced after commit `dc0cda18573f86369956dad3a16e61b4529bd9a1`. Section 2 excludes Anthropic and other defined parties while preserving independent users’ choice of tools for their own purposes. Prior versions, upstream code, third-party contributions and game assets retain their existing terms.
